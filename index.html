@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fictional luxury boutique hotel landing page for Asterion Caldera Boutique Hotel in Santorini, created as a portfolio demonstration.">
+  <title>Asterion Caldera Boutique Hotel | Santorini Portfolio Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="Asterion Caldera home">
+        <span class="brand-mark">A</span>
+        <span>
+          <strong>Asterion</strong>
+          <small>Caldera Boutique Hotel</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#hotel">Hotel</a>
+        <a href="#suites">Suites</a>
+        <a href="#dining">Dining</a>
+        <a href="#wellness">Wellness</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="nav-cta" href="#booking">Reserve</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-dark" id="hero" aria-label="Asterion Caldera hero">
+      <div class="hero-slider" aria-hidden="true">
+        <div class="hero-slide active" style="--bg: url('assets/images/hero-caldera-sunset.jpg')"></div>
+        <div class="hero-slide" style="--bg: url('assets/images/hero-infinity-dawn.jpg')"></div>
+        <div class="hero-slide" style="--bg: url('assets/images/hero-suite-bluehour.jpg')"></div>
+        <div class="hero-slide" style="--bg: url('assets/images/hero-courtyard-dusk.jpg')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">Imerovigli, Santorini</p>
+        <h1 class="reveal">Where Caldera Views Meet Timeless Luxury</h1>
+        <p class="hero-copy reveal">A fictional cliffside sanctuary of quiet suites, glowing terraces, Aegean rituals, and sunset moments designed for the portfolio imagination.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#booking">Book Your Stay</a>
+          <a class="btn btn-ghost" href="#suites">Explore Suites</a>
+        </div>
+      </div>
+
+      <form class="booking-widget reveal" id="booking" aria-label="Check availability">
+        <label>
+          <span>Check-in</span>
+          <input type="date" name="checkin" required>
+        </label>
+        <label>
+          <span>Check-out</span>
+          <input type="date" name="checkout" required>
+        </label>
+        <label>
+          <span>Guests</span>
+          <select name="guests" required>
+            <option value="2">2 guests</option>
+            <option value="1">1 guest</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Check Availability</button>
+        <p class="booking-note" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="hero-status" aria-label="Hero slide controls">
+        <button class="slide-control active" type="button" data-slide="0" aria-label="Show sunset caldera image"></button>
+        <button class="slide-control" type="button" data-slide="1" aria-label="Show infinity pool image"></button>
+        <button class="slide-control" type="button" data-slide="2" aria-label="Show suite terrace image"></button>
+        <button class="slide-control" type="button" data-slide="3" aria-label="Show courtyard dusk image"></button>
+      </div>
+    </section>
+
+    <section class="intro" id="hotel">
+      <div class="section-shell split">
+        <div class="intro-copy reveal">
+          <p class="eyebrow">The Hotel</p>
+          <h2>Asterion is imagined for travelers who want Santorini to feel private, cinematic, and deeply still.</h2>
+          <p>Set above the caldera in Imerovigli, this fictional boutique retreat blends sculptural Cycladic architecture with soft modern luxury: cave-like suites, terraces washed in sunset light, quiet breakfasts, and a pool edge that seems to meet the horizon.</p>
+          <div class="signature">Aegean light, composed with intention.</div>
+        </div>
+        <div class="intro-visual parallax-card reveal">
+          <img src="assets/images/hotel-exterior-caldera.jpg" alt="White Santorini boutique hotel exterior overlooking the caldera" loading="lazy">
+          <div class="floating-note">
+            <strong>18</strong>
+            <span>fictional suites above the caldera</span>
+          </div>
+        </div>
+      </div>
+      <div class="stats-band reveal" aria-label="Hotel highlights">
+        <div>
+          <strong class="counter" data-target="270">0</strong>
+          <span>degrees of blue horizon</span>
+        </div>
+        <div>
+          <strong class="counter" data-target="18">0</strong>
+          <span>serene suite concepts</span>
+        </div>
+        <div>
+          <strong class="counter" data-target="5">0</strong>
+          <span>curated guest rituals</span>
+        </div>
+        <div>
+          <strong class="counter" data-target="847">0</strong>
+          <span>Santorini postcode mood</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="suites section-tint" id="suites">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Rooms &amp; Suites</p>
+          <h2>Private sanctuaries shaped by light, stone, and the sea.</h2>
+          <p>Six fictional suite categories for a portfolio-grade booking experience, each with its own rhythm of privacy, view, and indulgence.</p>
+        </div>
+
+        <div class="suite-grid">
+          <article class="suite-card reveal" data-room="asteria">
+            <img src="assets/images/hero-suite-bluehour.jpg" alt="A romantic suite terrace at blue hour" loading="lazy">
+            <div class="suite-content">
+              <p class="suite-kicker">Signature View</p>
+              <h3>Asteria Caldera Suite</h3>
+              <p>Arched interiors, a private terrace, and sunset-facing plunge pool.</p>
+              <dl>
+                <div><dt>Size</dt><dd>48 m2</dd></div>
+                <div><dt>Guests</dt><dd>2</dd></div>
+                <div><dt>From</dt><dd>EUR 620</dd></div>
+              </dl>
+              <button class="text-button" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="suite-card reveal" data-room="helios">
+            <img src="assets/images/hero-infinity-dawn.jpg" alt="A private pool terrace at dawn" loading="lazy">
+            <div class="suite-content">
+              <p class="suite-kicker">Pool Edge</p>
+              <h3>Helios Infinity Residence</h3>
+              <p>A generous hideaway with horizon-level water and dining terrace.</p>
+              <dl>
+                <div><dt>Size</dt><dd>72 m2</dd></div>
+                <div><dt>Guests</dt><dd>3</dd></div>
+                <div><dt>From</dt><dd>EUR 890</dd></div>
+              </dl>
+              <button class="text-button" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="suite-card reveal" data-room="selene">
+            <img src="assets/images/suite-interior-seaview.jpg" alt="Elegant white suite interior with sea-view arch window" loading="lazy">
+            <div class="suite-content">
+              <p class="suite-kicker">Cave Calm</p>
+              <h3>Selene Cave Junior Suite</h3>
+              <p>Soft curves, luminous linen, and a tranquil window to the Aegean.</p>
+              <dl>
+                <div><dt>Size</dt><dd>39 m2</dd></div>
+                <div><dt>Guests</dt><dd>2</dd></div>
+                <div><dt>From</dt><dd>EUR 480</dd></div>
+              </dl>
+              <button class="text-button" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="suite-card reveal" data-room="orion">
+            <img src="assets/images/gallery-sunset-lounge.jpg" alt="Sunset lounge terrace with built-in white seating" loading="lazy">
+            <div class="suite-content">
+              <p class="suite-kicker">Terrace Ritual</p>
+              <h3>Orion Sunset Maisonette</h3>
+              <p>Two serene levels, a lounge terrace, and candlelit evening rituals.</p>
+              <dl>
+                <div><dt>Size</dt><dd>66 m2</dd></div>
+                <div><dt>Guests</dt><dd>4</dd></div>
+                <div><dt>From</dt><dd>EUR 760</dd></div>
+              </dl>
+              <button class="text-button" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="suite-card reveal" data-room="thalassa">
+            <img src="assets/images/gallery-cave-bath.jpg" alt="Luxury cave-suite bathroom with stone soaking tub" loading="lazy">
+            <div class="suite-content">
+              <p class="suite-kicker">Spa Suite</p>
+              <h3>Thalassa Bath Suite</h3>
+              <p>An intimate spa-like room with soaking tub and blue-tile alcove.</p>
+              <dl>
+                <div><dt>Size</dt><dd>52 m2</dd></div>
+                <div><dt>Guests</dt><dd>2</dd></div>
+                <div><dt>From</dt><dd>EUR 680</dd></div>
+              </dl>
+              <button class="text-button" type="button">View Details</button>
+            </div>
+          </article>
+
+          <article class="suite-card reveal" data-room="nyx">
+            <img src="assets/images/hero-courtyard-dusk.jpg" alt="Dusk courtyard with arched architecture and warm lanterns" loading="lazy">
+            <div class="suite-content">
+              <p class="suite-kicker">Evening Glow</p>
+              <h3>Nyx Courtyard Hideaway</h3>
+              <p>A cocoon of arches, soft lanterns, and secluded outdoor lounging.</p>
+              <dl>
+                <div><dt>Size</dt><dd>44 m2</dd></div>
+                <div><dt>Guests</dt><dd>2</dd></div>
+                <div><dt>From</dt><dd>EUR 540</dd></div>
+              </dl>
+              <button class="text-button" type="button">View Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dining" id="dining">
+      <div class="section-shell feature-row">
+        <div class="feature-image reveal">
+          <img src="assets/images/dining-breakfast-terrace.jpg" alt="Mediterranean breakfast terrace overlooking Santorini caldera" loading="lazy">
+        </div>
+        <div class="feature-copy reveal">
+          <p class="eyebrow">Dining</p>
+          <h2>Breakfast arrives with honey, citrus, quiet linen, and the first shimmer of the caldera.</h2>
+          <p>Morning menus celebrate the island in a fictional terrace setting: Greek yogurt, figs, sourdough pastries, thyme honey, herb oils, and sparkling views. Evenings unfold as small Mediterranean plates beside candlelit stone.</p>
+          <ul class="elegant-list">
+            <li>Caldera breakfast terrace</li>
+            <li>Private suite dining</li>
+            <li>Sunset aperitivo rituals</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wellness section-deep" id="wellness">
+      <div class="section-shell feature-row reverse">
+        <div class="feature-image reveal">
+          <img src="assets/images/wellness-spa-cave.jpg" alt="Cave-style Santorini spa treatment room with candles and white plaster" loading="lazy">
+        </div>
+        <div class="feature-copy reveal">
+          <p class="eyebrow">Wellness</p>
+          <h2>Candlelit calm, mineral textures, and slow rituals after a day in the sun.</h2>
+          <p>The fictional Asterion wellness concept pairs cave-spa stillness with Aegean botanicals: olive oil massage, warm stone therapy, aromatic steam, and quiet time beside a private plunge bath.</p>
+          <div class="rituals">
+            <span>Olive Renewal</span>
+            <span>Aegean Steam</span>
+            <span>Sunset Recovery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pool section-dark" id="pool">
+      <img class="pool-bg" src="assets/images/hero-infinity-dawn.jpg" alt="Infinity pool at dawn overlooking the Aegean" loading="lazy">
+      <div class="pool-overlay"></div>
+      <div class="pool-content reveal">
+        <p class="eyebrow">Infinity Pool</p>
+        <h2>A waterline drawn straight through the horizon.</h2>
+        <p>The pool terrace is imagined as the hotel's cinematic heart: morning swims in pearl light, cool stone beneath bare feet, and sunset reflections that turn the caldera gold.</p>
+        <a class="btn btn-light" href="#gallery">View the Mood</a>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Fragments of a fictional Santorini stay.</h2>
+          <p>Every image is generated for this portfolio project and saved locally with the site.</p>
+        </div>
+        <div class="masonry">
+          <button class="gallery-item tall reveal" type="button" data-full="assets/images/hotel-exterior-caldera.jpg" data-caption="Cliffside architecture above the caldera">
+            <img src="assets/images/hotel-exterior-caldera.jpg" alt="Cliffside white hotel architecture above the caldera" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-full="assets/images/architecture-arches-detail.jpg" data-caption="Arches, brass lanterns, and Santorini shadows">
+            <img src="assets/images/architecture-arches-detail.jpg" alt="White arched passageway with brass lanterns" loading="lazy">
+          </button>
+          <button class="gallery-item wide reveal" type="button" data-full="assets/images/hero-courtyard-dusk.jpg" data-caption="Dusk courtyard glow">
+            <img src="assets/images/hero-courtyard-dusk.jpg" alt="Dusk hotel courtyard with lanterns" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-full="assets/images/suite-interior-seaview.jpg" data-caption="Suite interiors shaped by white plaster and sea light">
+            <img src="assets/images/suite-interior-seaview.jpg" alt="Suite interior with arched sea view" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-full="assets/images/dining-breakfast-terrace.jpg" data-caption="Breakfast on the caldera terrace">
+            <img src="assets/images/dining-breakfast-terrace.jpg" alt="Breakfast terrace overlooking the sea" loading="lazy">
+          </button>
+          <button class="gallery-item tall reveal" type="button" data-full="assets/images/wellness-spa-cave.jpg" data-caption="Cave-spa wellness atmosphere">
+            <img src="assets/images/wellness-spa-cave.jpg" alt="Luxury cave spa room" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-full="assets/images/gallery-sunset-lounge.jpg" data-caption="Sunset lounge rituals">
+            <img src="assets/images/gallery-sunset-lounge.jpg" alt="Sunset lounge terrace with caldera view" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-full="assets/images/gallery-cave-bath.jpg" data-caption="Private bath suite details">
+            <img src="assets/images/gallery-cave-bath.jpg" alt="Cave-suite bathroom with soaking tub" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section-tint" id="reviews">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Guest Reviews</p>
+          <h2>Fictional notes from an imagined guestbook.</h2>
+        </div>
+        <div class="review-wrap reveal" aria-label="Guest review carousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous review">&lsaquo;</button>
+          <div class="review-track">
+            <article class="review-card active">
+              <p>"Everything felt composed for two people in love with light. The terrace, the breakfast, the silence at sunset: flawless."</p>
+              <strong>Elena &amp; Marco</strong>
+              <span>Milan</span>
+            </article>
+            <article class="review-card">
+              <p>"Asterion feels like a private film set above the sea. Every corner has texture, warmth, and a view you want to keep."</p>
+              <strong>Amara J.</strong>
+              <span>London</span>
+            </article>
+            <article class="review-card">
+              <p>"The pool at dawn was pure calm. It is the kind of fictional hotel you wish someone would actually build."</p>
+              <strong>Noah P.</strong>
+              <span>New York</span>
+            </article>
+            <article class="review-card">
+              <p>"Elegant without being cold, romantic without being loud. A beautiful portfolio concept with real hospitality feeling."</p>
+              <strong>Sofia K.</strong>
+              <span>Athens</span>
+            </article>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next review">&rsaquo;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-shell narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Details</p>
+          <h2>Useful notes for the demo stay.</h2>
+        </div>
+        <div class="accordion reveal">
+          <div class="faq-item">
+            <button type="button" aria-expanded="true">Is Asterion Caldera Boutique Hotel real?</button>
+            <div class="faq-panel">
+              <p>No. This is a fictional portfolio project created to demonstrate luxury hotel web design, static frontend development, and original generated visual assets.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false">Can the booking form process reservations?</button>
+            <div class="faq-panel">
+              <p>The interface is a static demo. It provides polished interactions and validation, but it does not connect to a backend or payment system.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" aria-expanded="false">Are the images stock photography?</button>
+            <div class="faq-panel">
+              <p>No. The images were generated for this fictional website and saved locally in the project assets folder.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-deep" id="contact">
+      <div class="section-shell contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Location / Contact</p>
+          <h2>Imerovigli, Santorini, Greece</h2>
+          <p>A fictional address line for a portfolio concept above the caldera, framed by blue horizon, white stone, and sunset air.</p>
+          <address>
+            <span>Demo Address: Imerovigli, Santorini 84700, Greece</span>
+            <span>Demo Phone: +30 22860 55518</span>
+            <span>Demo Email: hello@asterioncaldera.example</span>
+          </address>
+          <div class="weather-chip" aria-label="Santorini local time">
+            <span>Local time</span>
+            <strong id="localTime">--:--</strong>
+          </div>
+        </div>
+        <div class="map-card reveal" aria-label="Stylized Santorini location map">
+          <div class="map-sea"></div>
+          <div class="map-island"></div>
+          <div class="map-pin">
+            <span></span>
+            <strong>Asterion</strong>
+          </div>
+          <p>Caldera-facing demo location</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="section-shell newsletter-shell reveal">
+        <div>
+          <p class="eyebrow">Newsletter</p>
+          <h2>Receive the next fictional sunset.</h2>
+          <p>Portfolio-only updates about design, hospitality concepts, and crafted frontend experiences.</p>
+        </div>
+        <form class="newsletter-form" aria-label="Newsletter signup">
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input id="newsletterEmail" type="email" placeholder="you@example.com" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="section-shell footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#hero" aria-label="Asterion Caldera home">
+          <span class="brand-mark">A</span>
+          <span>
+            <strong>Asterion</strong>
+            <small>Caldera Boutique Hotel</small>
+          </span>
+        </a>
+        <p>This website is a portfolio example created for demonstration purposes. Asterion Caldera Boutique Hotel is not a real business.</p>
+      </div>
+      <div>
+        <h3>Navigate</h3>
+        <a href="#hotel">The Hotel</a>
+        <a href="#suites">Suites</a>
+        <a href="#dining">Dining</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div>
+        <h3>Demo Contact</h3>
+        <span>Imerovigli, Santorini 84700</span>
+        <span>+30 22860 55518</span>
+        <span>hello@asterioncaldera.example</span>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <div class="socials">
+          <a href="#footer" aria-label="Instagram placeholder">In</a>
+          <a href="#footer" aria-label="Pinterest placeholder">Pi</a>
+          <a href="#footer" aria-label="Travel journal placeholder">Jr</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="mobile-booking" type="button" aria-label="Open booking">Reserve</button>
+  <button class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+  <div class="modal" id="roomModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close room details">&times;</button>
+      <img id="modalImage" src="assets/images/hero-suite-bluehour.jpg" alt="">
+      <div class="modal-copy">
+        <p class="eyebrow" id="modalKicker">Signature View</p>
+        <h2 id="modalTitle">Asteria Caldera Suite</h2>
+        <p id="modalDescription"></p>
+        <ul id="modalFeatures"></ul>
+        <a class="btn btn-primary" href="#booking" data-close-modal>Check Dates</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Gallery image">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <figure>
+      <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close gallery image">&times;</button>
+      <img src="assets/images/hotel-exterior-caldera.jpg" alt="">
+      <figcaption></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
